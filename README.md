@@ -2,7 +2,7 @@
 
 # Sihle Dube
 ### **Data & AI Engineer | Solutions Architect**
-📍 Johannesburg, South Africa (Open to On-Site, Hybrid & Remote) &nbsp;|&nbsp; 📧 [Sihledube589@gmail.com](mailto:Sihledube589@gmail.com)
+Johannesburg, South Africa (Open to On-Site, Hybrid & Remote) &nbsp;|&nbsp; [Sihledube589@gmail.com](mailto:Sihledube589@gmail.com)
 
 [![Python](https://img.shields.io/badge/Python-3.12+-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://github.com/sihledube17)
 [![Polars](https://img.shields.io/badge/Polars-DataFrames-CD792C?style=for-the-badge&logo=polars&logoColor=white)](https://github.com/sihledube17)
@@ -19,32 +19,32 @@
 
 ---
 
-## 👨‍💻 Executive Overview
+## Executive Overview
 
 Production-focused **Data & AI Engineer** and **Solutions Architect**—trained in software development, data engineering, and systems architecture since the age of 14—specializing in transforming high-volume, unstructured operational telemetry into automated ETL pipelines, full-stack analytics applications, and executive decision intelligence systems.
 
-- 🚀 **Enterprise Production Impact:** Architected and deployed an end-to-end telemetry & financial reconciliation platform processing **273,000+ event log rows** across **168+ active users**, cutting monthly operational variance by **76%** and driving billable capacity delivery from **98.77% to 99.68%**.
-- ⚡ **Modern Data Stack:** Deep expertise across **Python (`Polars`, `DuckDB`, `Pandas`, `Pydantic`, `PyArrow`, `OpenPyXL`)**, **SQL (`PostgreSQL`, `SQLite`, `DuckDB`)**, **Cloud Sync (`Supabase`, `Prisma ORM`, `Google Drive API`)**, and **Full-Stack TypeScript (`Next.js 14`, `React 18`, `Zustand`, `Tailwind CSS`)**.
-- 🧠 **AI & Automation Engineering:** Designing deterministic data contracts, Dead-Letter Queue (DLQ) ingestion routers, time-series shift stitching engines, and automated multi-sheet BI report compilers.
+- **Enterprise Production Impact:** Architected and deployed an end-to-end telemetry & financial reconciliation platform processing **273,000+ event log rows** across **168+ active users**, cutting monthly operational variance by **76%** and driving billable capacity delivery from **98.77% to 99.68%**.
+- **Modern Data Stack:** Deep expertise across **Python (`Polars`, `DuckDB`, `Pandas`, `Pydantic`, `PyArrow`, `OpenPyXL`)**, **SQL (`PostgreSQL`, `SQLite`, `DuckDB`)**, **Cloud Sync (`Supabase`, `Prisma ORM`, `Google Drive API`)**, and **Full-Stack TypeScript (`Next.js 14`, `React 18`, `Zustand`, `Tailwind CSS`)**.
+- **AI & Automation Engineering:** Designing deterministic data contracts, Dead-Letter Queue (DLQ) ingestion routers, time-series shift stitching engines, and automated multi-sheet BI report compilers.
 
 ---
 
-## 🏗️ Flagship Production Repositories
+## Flagship Production Repositories
 
-### 1. 📊 [`enterprise-telemetry-reconciler`](https://github.com/sihledube17/enterprise-telemetry-reconciler)
+### 1. [`enterprise-telemetry-reconciler`](https://github.com/sihledube17/enterprise-telemetry-reconciler)
 > **Production Contact Center Telemetry, Shift Chronology & Financial Reconciliation Platform**  
 > *Tech Stack:* `Python` • `Pandas` • `Streamlit` • `Plotly` • `OpenPyXL` • `SQLite` • `Supabase` • `Docker` • `Pytest`
 - **Multi-Mode Ingestion & Midnight Shift Stitching:** Ingests raw telemetry `.csv` / `.zip` exports and 273k+ row Master Schedule files, contiguously stitching afternoon, twilight, and night shifts across midnight calendar boundaries while excluding prior-day tails.
 - **3-Mode Mathematical & Financial Valuation Engine:** Reconciles *Mode 1 (Productive Time & Adherence)*, *Mode 2 (Net-Billable Department Hours)*, and *Perspective 2 (Scheduled Absence Capacity & USD/ZAR Revenue Impact)*.
 - **Automated Executive PIVOT Scorecard Compiler:** Programmatically generates multi-sheet Excel workbooks with Red/Amber/Green KPI conditional styling, embedded charts, and Pareto leakage curves.
 
-### 2. ⚡ [`modern-data-engineering-pipelines`](https://github.com/sihledube17/modern-data-engineering-pipelines)
-> **High-Throughput Data Contracts, Dead-Letter Queue (DLQ) Routing & Zero-Copy DuckDB/Polars OLAP**  
+### 2. [`modern-data-engineering-pipelines`](https://github.com/sihledube17/modern-data-engineering-pipelines)
+> **High-Throughput Data Contracts, Dead-Letter Queue (DLQ) Routing & DuckDB/Polars OLAP**  
 > *Tech Stack:* `Python 3.12+` • `Polars` • `DuckDB` • `Pydantic v2` • `HTTPX` • `Pytest` • `Ruff` • `uv`
 - **Strict Ingestion Data Contracts:** Enforces `Pydantic v2` schema validation at the ingestion boundary for messy JSON Lines (`.jsonl`) event streams, normalizing currencies/amounts and routing malformed records to an auditable Dead-Letter Queue (DLQ) without halting pipeline execution.
-- **Zero-Copy Vectorized OLAP:** Converts validated events into `Polars` DataFrames and executes analytical SQL window functions (`RANK() OVER`, multi-currency FX aggregations) directly in-memory via `DuckDB`.
+- **Vectorized OLAP Warehousing:** Converts validated events into `Polars` DataFrames and executes analytical SQL window functions (`RANK() OVER`, multi-currency FX aggregations) directly in-memory via `DuckDB`.
 
-### 3. 🌐 [`nextjs-workforce-reconciliation-suite`](https://github.com/sihledube17/nextjs-workforce-reconciliation-suite)
+### 3. [`nextjs-workforce-reconciliation-suite`](https://github.com/sihledube17/nextjs-workforce-reconciliation-suite)
 > **Full-Stack TypeScript Telemetry Analytics & Interactive Shift Timeline Suite**  
 > *Tech Stack:* `Next.js 14` • `React 18` • `TypeScript` • `Prisma ORM` • `Zustand` • `Tailwind CSS` • `SheetJS (XLSX)`
 - **Type-Safe Reconciliation Engine:** Full-stack web architecture featuring deterministic agent identity resolution, semicolon/comma telemetry parsing, midnight-crossover shift reconstruction, and interactive Gantt timeline drawers.
@@ -52,7 +52,7 @@ Production-focused **Data & AI Engineer** and **Solutions Architect**—trained 
 
 ---
 
-## 🛠️ Architecture & Engineering Matrix
+## Architecture & Engineering Matrix
 
 | Domain | Core Technologies & Capabilities |
 | :--- | :--- |
